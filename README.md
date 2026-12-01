@@ -162,8 +162,10 @@ HackerRank SQL (Advanced) · HackerRank Python (Basic) · IBM Data Analysis with
 ## 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mariyababu06&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mariyababu06&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/Mariyababu06?tab=followers"><img src="https://img.shields.io/github/followers/Mariyababu06?style=for-the-badge&logo=github&color=2C5364" /></a>
+  <a href="https://github.com/Mariyababu06/customer-segmentation-using-rfm-analysis"><img src="https://img.shields.io/github/last-commit/Mariyababu06/customer-segmentation-using-rfm-analysis?style=for-the-badge&label=RFM%20last%20commit&color=2C5364" /></a>
+  <a href="https://github.com/Mariyababu06/saas-revenue-bridge-mrr-arr"><img src="https://img.shields.io/github/last-commit/Mariyababu06/saas-revenue-bridge-mrr-arr?style=for-the-badge&label=SaaS%20bridge%20last%20commit&color=2C5364" /></a>
+  <a href="https://github.com/Mariyababu06/realtime-fraud-ab-engine"><img src="https://img.shields.io/github/last-commit/Mariyababu06/realtime-fraud-ab-engine?style=for-the-badge&label=Fraud%20engine%20last%20commit&color=2C5364" /></a>
 </p>
 
 ---
